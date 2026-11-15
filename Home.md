@@ -4,7 +4,9 @@ The dedicated central home for public, source-attributed multi-game modding data
 
 ## Available now
 
-The first verified live refresh contains **120 entities and 171 attributed observations**, including five public creator accounts and seven accepted team memberships for Sodium, Lithium and Iris. Membership is not a claim of sole authorship or a complete creator catalog. Bethesda tool/runtime facts and 100 conditional LOOT metadata records with retained source context are also present. Coverage is partial; LOOT conditions are unevaluated and provider declarations are not game-tested compatibility.
+The complete pinned LOOT tranche brings the published snapshot to **4,775 entities and 4,875 attributed observations** as of November 15, 2026. This includes all **4,745 plugin rows** of one reviewed CC0 Oblivion masterlist, retained top-level context, Bethesda tool/runtime facts, and seven selected Modrinth projects with eleven public creator accounts and thirteen accepted team memberships. Current counts remain authoritative in the validation manifest below.
+
+This is complete coverage of that single pinned LOOT document, not every mod or every game. LOOT conditions remain unevaluated; provider declarations are not game-tested compatibility. Membership is not sole authorship or a complete creator catalog. [LOOT importer, source provenance and limits](https://github.com/Herbertofury/Modding-Knowledge/blob/main/docs/loot-import.md).
 
 - [Current downloadable SQLite snapshot](https://github.com/Herbertofury/Modding-Knowledge/blob/main/artifacts/modding-knowledge-latest.sqlite.gz)
 - [Current integrity, counts and hashes](https://github.com/Herbertofury/Modding-Knowledge/blob/main/artifacts/latest-validation.json)
