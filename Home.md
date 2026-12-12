@@ -11,6 +11,7 @@ This is complete coverage of that single pinned LOOT document, not every mod or 
 - [Current downloadable SQLite snapshot](https://github.com/Herbertofury/Modding-Knowledge/blob/main/artifacts/modding-knowledge-latest.sqlite.gz)
 - [Current integrity, counts and hashes](https://github.com/Herbertofury/Modding-Knowledge/blob/main/artifacts/latest-validation.json)
 - [Read-only JSON query and build instructions](https://github.com/Herbertofury/Modding-Knowledge#use-it)
+- [Query mod health](https://github.com/Herbertofury/Modding-Knowledge/blob/main/docs/mod-health-query.md#consumer): run `cargo run --locked --bin query_health -- --json --help` for inputs. The command reads an existing snapshot without changing it. With `--json`, read reports on stdout (exit 0) and errors on stderr (2: input; 1: snapshot, evidence limit or output). `unknown` is not a compatibility verdict.
 - [Structured records](https://github.com/Herbertofury/Modding-Knowledge/blob/main/data/reviewed-bundle.json)
 
 ## Refresh and reliability
